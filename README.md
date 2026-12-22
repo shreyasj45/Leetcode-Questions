@@ -87,6 +87,7 @@
 | [1636-sort-array-by-increasing-frequency](https://github.com/shreyasj45/Leetcode-Questions/tree/master/1636-sort-array-by-increasing-frequency) |
 | [2283-check-if-number-has-equal-digit-count-and-digit-value](https://github.com/shreyasj45/Leetcode-Questions/tree/master/2283-check-if-number-has-equal-digit-count-and-digit-value) |
 | [2364-count-number-of-bad-pairs](https://github.com/shreyasj45/Leetcode-Questions/tree/master/2364-count-number-of-bad-pairs) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shreyasj45/Leetcode-Questions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/shreyasj45/Leetcode-Questions/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/shreyasj45/Leetcode-Questions/tree/master/3731-find-missing-elements) |
 ## Stack
@@ -174,6 +175,7 @@
 | [1636-sort-array-by-increasing-frequency](https://github.com/shreyasj45/Leetcode-Questions/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/shreyasj45/Leetcode-Questions/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 | [2195-append-k-integers-with-minimal-sum](https://github.com/shreyasj45/Leetcode-Questions/tree/master/2195-append-k-integers-with-minimal-sum) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shreyasj45/Leetcode-Questions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3731-find-missing-elements](https://github.com/shreyasj45/Leetcode-Questions/tree/master/3731-find-missing-elements) |
 ## Merge Sort
 |  |
@@ -267,6 +269,7 @@
 | [2283-check-if-number-has-equal-digit-count-and-digit-value](https://github.com/shreyasj45/Leetcode-Questions/tree/master/2283-check-if-number-has-equal-digit-count-and-digit-value) |
 | [2844-minimum-operations-to-make-a-special-number](https://github.com/shreyasj45/Leetcode-Questions/tree/master/2844-minimum-operations-to-make-a-special-number) |
 | [3498-reverse-degree-of-a-string](https://github.com/shreyasj45/Leetcode-Questions/tree/master/3498-reverse-degree-of-a-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shreyasj45/Leetcode-Questions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3746-minimum-string-length-after-balanced-removals](https://github.com/shreyasj45/Leetcode-Questions/tree/master/3746-minimum-string-length-after-balanced-removals) |
 ## Counting
 |  |
@@ -277,6 +280,7 @@
 | [0692-top-k-frequent-words](https://github.com/shreyasj45/Leetcode-Questions/tree/master/0692-top-k-frequent-words) |
 | [2283-check-if-number-has-equal-digit-count-and-digit-value](https://github.com/shreyasj45/Leetcode-Questions/tree/master/2283-check-if-number-has-equal-digit-count-and-digit-value) |
 | [2364-count-number-of-bad-pairs](https://github.com/shreyasj45/Leetcode-Questions/tree/master/2364-count-number-of-bad-pairs) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shreyasj45/Leetcode-Questions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3746-minimum-string-length-after-balanced-removals](https://github.com/shreyasj45/Leetcode-Questions/tree/master/3746-minimum-string-length-after-balanced-removals) |
 ## Tree
 |  |
@@ -556,6 +560,7 @@
 | [2259-remove-digit-from-number-to-maximize-result](https://github.com/shreyasj45/Leetcode-Questions/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [2844-minimum-operations-to-make-a-special-number](https://github.com/shreyasj45/Leetcode-Questions/tree/master/2844-minimum-operations-to-make-a-special-number) |
 | [3523-make-array-non-decreasing](https://github.com/shreyasj45/Leetcode-Questions/tree/master/3523-make-array-non-decreasing) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shreyasj45/Leetcode-Questions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Bracket Sequences
 |  |
 | ------- |
