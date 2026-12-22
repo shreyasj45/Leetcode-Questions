@@ -82,6 +82,7 @@
 | [0496-next-greater-element-i](https://github.com/shreyasj45/Leetcode-Questions/tree/master/0496-next-greater-element-i) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/shreyasj45/Leetcode-Questions/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0692-top-k-frequent-words](https://github.com/shreyasj45/Leetcode-Questions/tree/master/0692-top-k-frequent-words) |
+| [0961-n-repeated-element-in-size-2n-array](https://github.com/shreyasj45/Leetcode-Questions/tree/master/0961-n-repeated-element-in-size-2n-array) |
 | [1171-remove-zero-sum-consecutive-nodes-from-linked-list](https://github.com/shreyasj45/Leetcode-Questions/tree/master/1171-remove-zero-sum-consecutive-nodes-from-linked-list) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/shreyasj45/Leetcode-Questions/tree/master/1636-sort-array-by-increasing-frequency) |
 | [2283-check-if-number-has-equal-digit-count-and-digit-value](https://github.com/shreyasj45/Leetcode-Questions/tree/master/2283-check-if-number-has-equal-digit-count-and-digit-value) |
@@ -220,6 +221,7 @@
 | [0739-daily-temperatures](https://github.com/shreyasj45/Leetcode-Questions/tree/master/0739-daily-temperatures) |
 | [0946-validate-stack-sequences](https://github.com/shreyasj45/Leetcode-Questions/tree/master/0946-validate-stack-sequences) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/shreyasj45/Leetcode-Questions/tree/master/0950-reveal-cards-in-increasing-order) |
+| [0961-n-repeated-element-in-size-2n-array](https://github.com/shreyasj45/Leetcode-Questions/tree/master/0961-n-repeated-element-in-size-2n-array) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/shreyasj45/Leetcode-Questions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1046-last-stone-weight](https://github.com/shreyasj45/Leetcode-Questions/tree/master/1046-last-stone-weight) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/shreyasj45/Leetcode-Questions/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
@@ -606,4 +608,8 @@
 |  |
 | ------- |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/shreyasj45/Leetcode-Questions/tree/master/2433-find-the-original-array-of-prefix-xor) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0961-n-repeated-element-in-size-2n-array](https://github.com/shreyasj45/Leetcode-Questions/tree/master/0961-n-repeated-element-in-size-2n-array) |
 <!---LeetCode Topics End-->
